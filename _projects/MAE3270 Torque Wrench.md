@@ -7,6 +7,7 @@ image: /assets/images/deform.png
 
 ## Assignment Background
 
+
 In MAE 3270 - Mechanics of Materials, we were tasked with designing a non-ratcheting torque wrench with regards to strength, fatigure, crack propagation, and cost such that it will deflect an inch under a 600 in-lb load.
 
 ## 1. Baseline Design
@@ -15,14 +16,14 @@ In MAE 3270 - Mechanics of Materials, we were tasked with designing a non-ratche
 
 From hand calculations: 
 
-Maximum normal stress = 35.6 ksi
-Deflection = 0.421 inches
+Maximum normal stress = 35.6 ksi</n>
+Deflection = 0.421 inches</n>
 
 
 From FEM:
 
-Maximum normal stress = 67.17 ksi
-Deflection = 0.467 inches
+Maximum normal stress = 67.17 ksi</n>
+Deflection = 0.467 inches</n>
 
 
 ### 1.2 Questions
@@ -36,20 +37,20 @@ The deflection has only a 10.4% difference. The beam model assumes that the beam
 ### 2.1 Results
 
 <div style="text-align: center;">
-  <img src="{{ '/assets/images/WCAD.jpg' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/WCAD.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 
-Material: 1020 Steel Annealed
-Young's Modulus: 30e6 psi
-Poisson's Ratio: 0.29
-Yield Strength: 43 ksi
-Fracture Toughness: 50 ksi
-Fatigue Strength (10^5 Cycles): 41 ksi
-Density: 0.2836 lb per cubic inch
-Cost: 0.6 dollars per pound
+Material: 1020 Steel Annealed </n>
+Young's Modulus: 30e6 psi</n>
+Poisson's Ratio: 0.29</n>
+Yield Strength: 43 ksi</n>
+Fracture Toughness: 50 ksi</n>
+Fatigue Strength (10^5 Cycles): 41 ksi</n>
+Density: 0.2836 lb per cubic inch</n>
+Cost: 0.6 dollars per pound</n>
 
 <div style="text-align: center;">
-  <img src="{{ '/assets/images/setup.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/Setup.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 
 <div style="text-align: center;">
@@ -67,9 +68,9 @@ The FEM once again shows a higher maximum normal stress, yet similarly shows alm
 
 The deflection is almost double the predicted deflection which is a benefit of having a very long torque wrench. The same angular deflection due to the torsion on the driver has a larger impact on the linear deflection on the end of the torque wrench. With an about 2 inch deflection for a 600 in-lb load, this produces a fidelity of 300 in-lb for each inch of deflection. 
 
-Weight: 2.55 lb
-Cost: $1.53
-Recyclable, easily machinable, and is corrosion resistant to freshwater
+Weight: 2.55 lb</n>
+Cost: $1.53</n>
+Recyclable, easily machinable, and is corrosion resistant to freshwater</n>
 
 ### 2.2 Reflection
 
