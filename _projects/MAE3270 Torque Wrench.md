@@ -2,7 +2,7 @@
 layout: project
 title: Torque Wrench Analysis
 description: Class Assignment
-image: /assets/images/wrench.jpg
+image: /assets/images/deform.png
 ---
 
 ## Assignment Background
@@ -11,7 +11,7 @@ In MAE 3270 - Mechanics of Materials, we were tasked with designing a non-ratche
 
 ## 1. Baseline Design
 
-# 1.1 Results
+### 1.1 Results
 
 From hand calculations: 
 
@@ -25,7 +25,7 @@ Maximum normal stress = 67.17 ksi
 Deflection = 0.467 inches
 
 
-# 1.2 Questions
+### 1.2 Questions
 
 The FEM maximum normal stress has a 61.4% difference from the normal stress found from hand calculations. This is due to stress concentrations at the driver of the torque wrench. The beam bending model overlooks the interaction with the "beam" portion of the torque wrench and the driver. The stress concentration at this local area creates a very large stress, while the normal stress along the torque wrench body itself is very similar to the model.
 
@@ -33,7 +33,7 @@ The deflection has only a 10.4% difference. The beam model assumes that the beam
 
 ## 2. My Design
 
-# 2.1 Results
+### 2.1 Results
 
 <div style="text-align: center;">
   <img src="{{ '/assets/images/WCAD.jpg' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
@@ -49,20 +49,20 @@ Density: 0.2836 lb per cubic inch
 Cost: 0.6 dollars per pound
 
 <div style="text-align: center;">
-  <img src="{{ '/assets/images/setup.jpg' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/setup.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 
 <div style="text-align: center;">
-  <img src="{{ '/assets/images/stress.jpg' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/stress.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 <div style="text-align: center;">
-  <img src="{{ '/assets/images/cstress.jpg' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/cstress.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 
 The FEM once again shows a higher maximum normal stress, yet similarly shows almost an identical normal stress on the beam portion of the wrench. 
 
 <div style="text-align: center;">
-  <img src="{{ '/assets/images/deform.jpg' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/deform.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
 </div>
 
 The deflection is almost double the predicted deflection which is a benefit of having a very long torque wrench. The same angular deflection due to the torsion on the driver has a larger impact on the linear deflection on the end of the torque wrench. With an about 2 inch deflection for a 600 in-lb load, this produces a fidelity of 300 in-lb for each inch of deflection. 
@@ -71,7 +71,7 @@ Weight: 2.55 lb
 Cost: $1.53
 Recyclable, easily machinable, and is corrosion resistant to freshwater
 
-# 2.2 Reflection
+### 2.2 Reflection
 
 This design is optimized only for the parameters given in this assignment, but in reality would not function well as a torque wrench. For mass production it would be better to have a material that could be cast. Additionaly, length should be a factor in the torque wrench's design since this current design, more than 3.5 feet in length, would be very difficult to handle.
 
