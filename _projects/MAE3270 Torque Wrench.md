@@ -46,7 +46,9 @@ The deflection has only a 10.4% difference. The beam model assumes that the beam
 | Fatigue Strength (10⁵ cycles) | 41 ksi |
 | Density | 0.2836 lb/in³ |
 | Cost | $0.60/lb |
-
+| FOS - Strength | 2.0 |
+| FOS - Crack Propogation | 5.90 |
+| FOS - Fatigue | 1.92 |
 <div style="text-align: center;">
   <img src="{{ '/assets/images/Setup.png' | relative_url }}" alt="FEM setup" style="max-width: 100%; height: auto;">
 </div>
