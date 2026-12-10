@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Fluids
+title: Systems
 description: Class Assignment
 technologies: []
 image: /assets/images/sys.jpg
