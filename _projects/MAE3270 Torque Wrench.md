@@ -37,18 +37,27 @@ The deflection has only a 10.4% difference. The beam model assumes that the beam
 
 **Material: 1020 Steel, Annealed**
 
-| Property | Value |
-|:---|:---|
-| Young's Modulus | 30 × 10⁶ psi |
-| Poisson's Ratio | 0.29 |
-| Yield Strength | 43 ksi |
-| Fracture Toughness | 50 ksi |
-| Fatigue Strength (10⁵ cycles) | 41 ksi |
-| Density | 0.2836 lb/in³ |
-| Cost | $0.60/lb |
-| FOS - Strength | 2.0 |
-| FOS - Crack Propogation | 5.90 |
-| FOS - Fatigue | 1.92 |
+<table style="width: 100%; border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th style="border: 1px solid #ccc; padding: 8px; text-align: left;">Property</th>
+      <th style="border: 1px solid #ccc; padding: 8px; text-align: left;">Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Young's Modulus</td><td style="border: 1px solid #ccc; padding: 8px;">30 × 10⁶ psi</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Poisson's Ratio</td><td style="border: 1px solid #ccc; padding: 8px;">0.29</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Yield Strength</td><td style="border: 1px solid #ccc; padding: 8px;">43 ksi</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Fracture Toughness</td><td style="border: 1px solid #ccc; padding: 8px;">50 ksi</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Fatigue Strength (10⁵ cycles)</td><td style="border: 1px solid #ccc; padding: 8px;">41 ksi</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Density</td><td style="border: 1px solid #ccc; padding: 8px;">0.2836 lb/in³</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">Cost</td><td style="border: 1px solid #ccc; padding: 8px;">$0.60/lb</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">FOS – Strength</td><td style="border: 1px solid #ccc; padding: 8px;">2.00</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">FOS – Crack Propagation</td><td style="border: 1px solid #ccc; padding: 8px;">5.90</td></tr>
+    <tr><td style="border: 1px solid #ccc; padding: 8px;">FOS – Fatigue</td><td style="border: 1px solid #ccc; padding: 8px;">1.92</td></tr>
+  </tbody>
+</table>
+
 <div style="text-align: center;">
   <img src="{{ '/assets/images/Setup.png' | relative_url }}" alt="FEM setup" style="max-width: 100%; height: auto;">
 </div>
