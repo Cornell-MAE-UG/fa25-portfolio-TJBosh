@@ -87,3 +87,48 @@ Since this design is relatively thin, it may alternatively be reasonable design 
 Larger companies typically have internal wikis and databases that provide resources for finding information on vendors to use for tooling or how to make a mold. Additionally, for required material data, it would make sense to use references such as MMPDS. To determine how well these wrenches physically perform, testing should be conducted on a large sample before production to ensure that the model correctly predicts the deflection for a given torque. Depending on how uniform the wrenches are, this testing may demonstrate that individual calibration is necessary.
 
 Lifelong learning is definitely essential as an engineer, since each project requires its own unique skillset. I plan to approach each project as a completely new entity in which I get to figure out something new, guided by my existing knowledge. It has been described to me that mechanical engineers are the "multitool" of the engineering world, and this is clearly true. The challenges of each new project call for something entirely different, requiring me to constantly learn new things.
+
+### MATLAB Code
+
+```matlab
+% Material properties and design parameters
+
+name = '1020';       % Material name
+M = 600;             % Maximum torque (in-lbf)
+L = 40;              % Length from drive to load application (inches)
+h = 0.75;            % Width (inches)
+b = 0.3;              % Thickness (inches)
+E = 30.E6;            % Young's modulus (psi)
+nu = 0.29;            % Poisson's ratio
+su = 43.E3;           % Yield strength (psi)
+KIC = 50.E3;          % Fracture toughness (psi*sqrt(in))
+sfatigue = 41.E3;     % Fatigue strength at 10^5 cycles, R = -1 (psi)
+rho = 0.2836;         % Density (lb/in^3)
+cost = 0.6;           % Cost ($/lb)
+
+% Cross-sectional moment of inertia
+I = b*(h^3)/12;
+
+% Stress and deflection calculations
+max_stress = M*h/(2*I);
+max_deflec = (M/L)*L^3/(3*E*I);
+
+% Safety factor calculations
+X0 = su/max_stress;
+XK = KIC/(1.12*max_stress*sqrt(pi*0.04));
+XS = sfatigue/max_stress;
+
+% Weight and cost calculations
+V = L*b*h;
+mass = V*rho;
+full_cost = mass*cost;
+
+% Display results
+fprintf('Stress = %.3f psi\n', max_stress);
+fprintf('Deformation = %.3f in\n', max_deflec);
+fprintf('Safety factor for strength = %.1f\n', X0);
+fprintf('Safety factor for crack growth = %.2f\n', XK);
+fprintf('Safety factor for fatigue = %.2f\n', XS);
+fprintf('Weight = %.2f lb\n', mass);
+fprintf('Cost = %.2f dollars\n', full_cost);
+```
